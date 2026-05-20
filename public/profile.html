@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            ConnectHub
+        </div>
+
+        <div class="nav-links">
+
+            <a href="feed.html">
+                Home
+            </a>
+
+            <a href="profile.html"
+               class="active-nav">
+                Profile
+            </a>
+
+            <a href="#"
+               onclick="logout()">
+                Logout
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- PROFILE SECTION -->
+
+    <div class="instagram-profile">
+
+        <!-- LEFT -->
+
+        <div class="profile-left">
+
+            <img
+                id="profilePic"
+                class="profile-image"
+                src=""
+            >
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="profile-right">
+
+            <!-- TOP -->
+
+            <div class="profile-top">
+
+                <h1 id="profileName">
+                    Username
+                </h1>
+
+                <button
+                    class="edit-profile-btn"
+                    onclick="toggleEditProfile()"
+                >
+                    Edit Profile
+                </button>
+
+            </div>
+
+            <!-- STATS -->
+
+            <div class="profile-stats">
+
+                <div class="stat-box">
+                    <strong id="postsCount">0</strong>
+                    <span>posts</span>
+                </div>
+
+                <div
+                    class="stat-box"
+                    onclick="openFollowers()"
+                >
+                    <strong id="followersCount">0</strong>
+                    <span>followers</span>
+                </div>
+
+                <div
+                    class="stat-box"
+                    onclick="openFollowing()"
+                >
+                    <strong id="followingCount">0</strong>
+                    <span>following</span>
+                </div>
+
+            </div>
+
+            <!-- BIO -->
+
+            <div class="profile-bio">
+
+                <h3 id="profileFullName">
+                    Full Name
+                </h3>
+
+                <p id="profileBio">
+                    Bio
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- EDIT PROFILE -->
+
+    <div
+        class="edit-profile-container"
+        id="editProfileBox"
+        style="display:none;"
+    >
+
+        <h2>
+            Edit Profile
+        </h2>
+
+        <input
+            type="text"
+            id="editName"
+            placeholder="Full Name"
+        >
+
+        <textarea
+            id="editBio"
+            placeholder="Bio"
+        ></textarea>
+
+        <input
+            type="text"
+            id="editDP"
+            placeholder="Profile Image URL"
+        >
+
+        <button
+            onclick="saveProfile()"
+        >
+            Save Changes
+        </button>
+
+    </div>
+
+    <!-- POSTS GRID -->
+
+    <div class="profile-posts-section">
+
+        <h2>
+            Posts
+        </h2>
+
+        <div
+            class="profile-posts-grid"
+            id="profilePostsGrid"
+        >
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

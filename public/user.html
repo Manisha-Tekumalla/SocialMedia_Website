@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>User Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        ConnectHub
+    </div>
+
+    <div class="nav-links">
+
+        <a href="feed.html">
+            Feed
+        </a>
+
+        <a href="profile.html">
+            My Profile
+        </a>
+
+        <a href="#"
+           onclick="logout()">
+            Logout
+        </a>
+
+    </div>
+
+</nav>
+
+<div class="profile-cover"></div>
+
+<div class="profile-info">
+
+    <img id="userProfilePic">
+
+    <h1 id="userProfileName"></h1>
+
+    <p id="userProfileBio"></p>
+
+    <div class="profile-stats">
+
+        <div>
+            <h2 id="userPostsCount">0</h2>
+            <p>Posts</p>
+        </div>
+
+        <div>
+            <h2 id="userFollowersCount">0</h2>
+            <p>Followers</p>
+        </div>
+
+        <div>
+            <h2 id="userFollowingCount">0</h2>
+            <p>Following</p>
+        </div>
+
+    </div>
+
+    <button
+        id="visitFollowBtn"
+        class="edit-btn"
+    >
+        Follow
+    </button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
